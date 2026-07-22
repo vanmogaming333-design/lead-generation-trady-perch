@@ -1,0 +1,7 @@
+streamlit>=1.38
+pandas>=2.0
+python-dotenv>=1.0
+beautifulsoup4>=4.12
+requests>=2.31
+groq>=0.11
+playwright>=1.45
